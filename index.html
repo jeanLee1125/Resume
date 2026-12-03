@@ -371,9 +371,9 @@
   <div class="meta-row"><p class="meta">자사 서비스 · 2025.05 ~ 운영 중</p><div class="tags"><span>Laravel 11/12</span><span>Inertia.js</span><span>React 19</span><span>TypeScript</span><span>Kotlin</span><span>Spring Boot 3</span><span>jOOQ</span><span>FCM</span><span>재구축</span></div></div>
   <p><b>기존 관리자 단독 개발(커밋 38/39) → 재구축 프로젝트 관리자 파트 담당</b> — 병원 정보·커뮤니티·건강 콘텐츠·퀴즈를 제공하는 앱입니다. 기존 관리자(Laravel 11), 모바일 API(Kotlin/Spring), 새로 합친 서비스(Laravel 12) 세 코드베이스를 모두 작업했습니다.</p>
   <ul>
-    <li class="kv"><span class="k">재구축</span><span class="v">따로 있던 관리자와 모바일 API를 Laravel 12 + Inertia + React 19 + TypeScript 하나로 합치는 프로젝트에서 관리자 파트 담당</span></li>
+    <li class="kv"><span class="k">재구축</span><span class="v">따로 있던 관리자와 모바일 API를 Laravel 12 + Inertia + React 19 + TypeScript 하나로 합치는 프로젝트에서 관리자 파트 담당 (React 화면은 AI 코딩 도구로 구현)</span></li>
     <li class="kv"><span class="k">시간대 문제 해결</span><span class="v">기존 DB는 시간을 한국 시간 문자열로 저장하는데 앱은 UTC 기준이라 모든 시간이 9시간씩 어긋났습니다. 저장·조회·응답 변환을 한곳에서 처리하는 공통 trait을 만들어 모델 약 20개에 적용했습니다.</span></li>
-    <li class="kv"><span class="k">모바일 API</span><span class="v">Kotlin/Spring Boot 3 + jOOQ 서버에 콘텐츠·검색 API, 대댓글 FCM 푸시, 토큰 만료·재발급, S3 서명 URL 만료 처리 개발</span></li>
+    <li class="kv"><span class="k">모바일 API</span><span class="v">기존 Kotlin/Spring Boot 3 + jOOQ 모바일 API에 콘텐츠·검색 API, 대댓글 FCM 푸시, 토큰 만료·재발급, S3 서명 URL 만료 처리 기능 추가</span></li>
   </ul>
   <div class="ts">
     <p class="ts-title">트러블슈팅 — 푸시 알림이 안 가거나 여러 번 가는 문제</p>
